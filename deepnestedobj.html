@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Ticket Booking</title>
+    <link rel="stylesheet" href="deepnestedobj.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎬 Movie Ticket Booking</h1>
+
+        <label>Customer Name</label>
+        <input type="text" id="customer" placeholder="Enter your name">
+
+        <label>Select Movie</label>
+        <select id="movie">
+            <option value="250">OG - ₹250</option>
+            <option value="200">JAILER - ₹200</option>
+            <option value="180">Interstellar - ₹180</option>
+        </select>
+
+        <label>Ticket Type</label>
+        <select id="ticketType">
+            <option value="Regular">Regular</option>
+            <option value="Premium">Premium (+₹100)</option>
+            <option value="VIP">VIP (+₹200)</option>
+        </select>
+
+        <label>Number of Tickets</label>
+        <input type="number" id="tickets" min="1" max="10" value="1">
+
+        <label>Show Time</label>
+        <select id="showTime">
+            <option>10:00 AM</option>
+            <option>2:00 PM</option>
+            <option>6:00 PM</option>
+            <option>9:00 PM</option>
+        </select>
+
+        <button onclick="bookTicket()">Book Ticket</button>
+
+        <div id="output"></div>
+    </div>
+
+    <script src="deepnestedobj.js"></script>
+</body>
+</html>

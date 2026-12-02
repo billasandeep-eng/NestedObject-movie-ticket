@@ -1,0 +1,103 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    color: white;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background: url("https://i.pinimg.com/736x/f2/ee/f7/f2eef7a8cf46931d6e6a8e5d9acc03b8.jpg");
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    background: #1d2633;
+    border: 1px solid #454d59;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #0006;
+}
+
+h1 {
+    text-align: center;
+    color: #ff4b5c;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #515d6d;
+    border-radius: 7px;
+    background: #101820;
+    color: white;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #ff4b5c;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e52e42;
+}
+
+#output {
+    margin-top: 25px;
+}
+
+.ticket {
+    padding: 20px;
+    background: #fff;
+    color: #222;
+    border-radius: 10px;
+    border-top: 5px dashed #ff4b5c;
+    overflow-wrap: anywhere;
+}
+
+.ticket h2 {
+    text-align: center;
+    color: #e52e42;
+}
+
+.ticket p {
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #ccc;
+}
+
+.total {
+    font-size: 21px;
+    font-weight: bold;
+    color: #16834a;
+}
+
+pre {
+    padding: 12px;
+    background: #101820;
+    color: #a8f0c6;
+    border-radius: 8px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+}
